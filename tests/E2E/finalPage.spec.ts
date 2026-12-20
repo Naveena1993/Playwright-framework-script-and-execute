@@ -60,6 +60,10 @@ test.describe("Final page validation", () => {
         await expect(page).toHaveURL("https://www.saucedemo.com/inventory.html")
     })
 
+      test("validate back home button 1234 ", async({page}) =>{
+        await finalPage.clickOnBackHomeButton()
+        await expect(page).toHaveURL("https://www.saucedemo.com/inventory.html")
+    })
 
   
 })
