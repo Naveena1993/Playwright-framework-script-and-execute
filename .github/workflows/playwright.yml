@@ -23,9 +23,9 @@ jobs:
     - name: Run smoke Tests
       run: npx playwright test tests/smoke
 
-      -name: upload Playwright report
+    - name: Upload Playwright report
       if: always()
-    - uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:
         name: playwright-report
