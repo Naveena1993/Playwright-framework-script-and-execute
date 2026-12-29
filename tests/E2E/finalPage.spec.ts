@@ -31,7 +31,7 @@ test.describe("Final page validation", () => {
 
         await page.goto(BASE_URL)
         await loginPage.login(USERNAME, PASSWORD)
-        await expect(page).toHaveURL("https://www.saucedemo.com/inventory.html/Engineer B")
+        await expect(page).toHaveURL("https://www.saucedemo.com/inventory.html")
         await productPage.getSpecificProductsDetails(productsCart)
         await productPage.clickOnCartLink()
         await cartPage.clickOnCheckoutButton()
