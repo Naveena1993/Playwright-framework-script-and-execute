@@ -72,7 +72,7 @@ test.describe("Product page validation", () => {
 
     })
 
-      test.only("Filter by price low to high", async({page}) =>{
+      test("Filter by price low to high", async({page}) =>{
 
         await productPage.filterByPriceowtoHigh()
         const prices = await productPage.getProductPrices()
@@ -81,7 +81,7 @@ test.describe("Product page validation", () => {
 
     })
 
-          test.only("Filter by price high to low", async({page}) =>{
+          test("Filter by price high to low", async({page}) =>{
 
         await productPage.filterByPriceHightoLow()
         const prices = await productPage.getProductPrices()
